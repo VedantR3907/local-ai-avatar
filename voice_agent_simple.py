@@ -36,7 +36,7 @@ FACE_VIDEO      = os.path.abspath("examples/face/women.mp4")
 OUT_DIR         = os.path.abspath("outputs")
 
 # Ollama Cloud (https://docs.ollama.com/cloud)
-OLLAMA_API_KEY  = "20e8614648a846a78aad0eb90beeddb3.Iu3v9IluH-v48Vhj803osISB"
+OLLAMA_API_KEY  = os.environ.get("OLLAMA_API_KEY", "")
 OLLAMA_HOST     = "https://ollama.com"
 OLLAMA_MODEL    = "gpt-oss:120b"
 

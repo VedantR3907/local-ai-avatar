@@ -132,6 +132,7 @@ checkpoints/
 
 ```powershell
 $env:KMP_DUPLICATE_LIB_OK="TRUE"
+$env:OLLAMA_API_KEY="your-key-here"   # https://ollama.com/settings/keys
 $env:TORCHDYNAMO_DISABLE="1"
 & "C:\conda_envs\video_retalking\python.exe" voice_agent_simple.py
 ```
@@ -142,7 +143,6 @@ The output video opens automatically when ready (~2-5 min on a mid-range GPU).
 **Config (top of `voice_agent_simple.py`):**
 
 ```python
-OLLAMA_API_KEY = "your-key-here"   # https://ollama.com/settings/keys
 OLLAMA_MODEL   = "gpt-oss:120b"    # or any model on Ollama Cloud
 FACE_VIDEO     = "examples/face/women.mp4"  # swap with any face video
 ```
